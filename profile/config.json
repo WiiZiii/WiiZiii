@@ -66,5 +66,6 @@
     { "label": "Email", "url": "mailto:contact@enkode.fr", "icon": "mail" }
   ],
   "includePrivateStats": true,
-  "showActivity": true
+  "showActivity": false,
+  "showLanguages": false
 }

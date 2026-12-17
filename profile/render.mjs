@@ -405,7 +405,7 @@ function page(src) {
   if (config.showActivity !== false) {
     lines.push(`<p align="center">${P('stats', 'Statistiques GitHub', '49%')} ${P('languages', 'Langages les plus utilisés', '49%')}</p>`);
     lines.push(`<p align="center">${P('streak', 'Contributions sur un an et séries', '100%')}</p>`);
-  } else {
+  } else if (config.showLanguages !== false) {
     lines.push(`<p align="center">${P('languages', 'Langages les plus utilisés', '49%')}</p>`);
   }
   lines.push(`<p align="center">${P('projects', config.projectsTitle, '100%')}</p>`);
