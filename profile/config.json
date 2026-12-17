@@ -1,0 +1,70 @@
+{
+  "username": "WiiZiii",
+  "headerName": "EK-SCP",
+  "role": "Développeur logiciel pour l'imprimerie et les arts graphiques",
+  "company": "Enkode · enkode.fr",
+  "location": "Bourgogne, France",
+  "about": [
+    { "message": "feat: boutiques web-to-print sur mesure pour imprimeries", "date": "en cours" },
+    { "message": "feat: panneaux Illustrator pour le prépresse (BAT, œillets, calibration)", "date": "ce mois-ci" },
+    { "message": "feat: Enkroma, ERP de production pour imprimerie", "date": "2026" },
+    { "message": "init: Enkode, du code pour les métiers de l'encre", "date": "2026" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Prisma", "icon": "siPrisma" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Supabase", "icon": "siSupabase" },
+    { "name": "Vercel", "icon": "siVercel" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "Electron", "icon": "siElectron" },
+    { "name": "Godot", "icon": "siGodotengine" },
+    { "name": "Unreal C++", "icon": "siUnrealengine" },
+    { "name": "Illustrator", "icon": "pen" },
+    { "name": "Photoshop", "icon": "layers" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projectsTitle": "Ce que je construis",
+  "projects": [
+    {
+      "name": "Enkroma",
+      "link": "https://enkode.fr/erp-imprimerie",
+      "description": "ERP de production pour imprimerie : devis, dossiers de fabrication, planning, expéditions.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Prisma", "PostgreSQL"]
+    },
+    {
+      "name": "Boutiques web-to-print",
+      "link": "https://enkode.fr/web-to-print",
+      "description": "Boutiques sur mesure : tarification dynamique, contrôle des fichiers, BAT en ligne.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "React", "Node.js"]
+    },
+    {
+      "name": "Panneaux Adobe",
+      "link": "https://enkode.fr/scripts-adobe",
+      "description": "Panneaux CEP et scripts Illustrator / Photoshop pour le prépresse : BAT en un clic, calibration.",
+      "language": "JavaScript",
+      "tags": ["ExtendScript", "CEP"]
+    },
+    {
+      "name": "Automatisations d'atelier",
+      "link": "https://enkode.fr/automatisation-imprimerie",
+      "description": "Devis à lien suivi, relances, BAT validés en ligne, connecteurs contre la double saisie.",
+      "language": "TypeScript",
+      "tags": ["API", "Node.js"]
+    }
+  ],
+  "links": [
+    { "label": "enkode.fr", "url": "https://enkode.fr", "icon": "globe" },
+    { "label": "Réalisations", "url": "https://enkode.fr/realisations", "icon": "grid" },
+    { "label": "GitHub", "url": "https://github.com/WiiZiii", "icon": "siGithub" },
+    { "label": "Email", "url": "mailto:contact@enkode.fr", "icon": "mail" }
+  ],
+  "includePrivateStats": true,
+  "showActivity": true
+}

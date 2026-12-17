@@ -1,0 +1,19 @@
+{
+  "name": "github-profil",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Profil GitHub EK-SCP : cartes SVG animées en carrés",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0"
+  }
+}

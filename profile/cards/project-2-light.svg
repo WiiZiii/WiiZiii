@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="200" viewBox="0 0 630 200" role="img" aria-label="Boutiques web-to-print : Boutiques sur mesure : tarification dynamique, contrôle des fichiers, BAT en ligne.">
+<title>Boutiques web-to-print : Boutiques sur mesure : tarification dynamique, contrôle des fichiers, BAT en ligne.</title><style>
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.p,.f,.dr,.fl,.ln,.sw{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.2,.7,.3,1)}
+.p{animation-name:pop;transform-box:fill-box;transform-origin:center}
+.f{animation-name:fade}
+.dr{animation-name:drop;transform-box:fill-box}
+.fl{animation-name:flip;transform-box:fill-box;transform-origin:center}
+.ln{animation-name:line;animation-timing-function:linear}
+.sw{animation-name:sweep;animation-timing-function:ease-in-out}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}5%{opacity:1;transform:scale(1)}86%{opacity:1;transform:scale(1)}93%,100%{opacity:0;transform:scale(.2)}}
+@keyframes fade{0%{opacity:0}6%{opacity:1}86%{opacity:1}93%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-70px)}6%{opacity:1;transform:translateY(0)}86%{opacity:1;transform:translateY(0)}93%,100%{opacity:0;transform:translateY(0)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}6%{opacity:1;transform:scaleX(1)}86%{opacity:1;transform:scaleX(1)}93%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes line{0%{stroke-dashoffset:var(--l)}22%{stroke-dashoffset:0;opacity:1}86%{stroke-dashoffset:0;opacity:1}93%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes sweep{0%,30%{transform:translateX(-260px);opacity:0}33%{opacity:.55}45%{transform:translateX(900px);opacity:0}100%{transform:translateX(900px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.sw{opacity:0}}</style>
+<rect x="1" y="1" width="628" height="198" rx="14" fill="#F4F1E8" stroke="#E0D9C5" stroke-width="2"/>
+<text class="f" x="32" y="52" font-size="24" font-weight="700" fill="#0D0C0A" style="animation-delay:0.1s">Boutiques web-to-print</text><text class="f" x="598" y="52" font-size="22" fill="#6B6559" text-anchor="end" style="animation-delay:0.1s">↗</text><text class="f" x="32" y="88" font-size="16" fill="#6B6559" style="animation-delay:0.3s">Boutiques sur mesure : tarification dynamique,</text><text class="f" x="32" y="112" font-size="16" fill="#6B6559" style="animation-delay:0.4s">contrôle des fichiers, BAT en ligne.</text><rect class="p" x="32" y="155" width="14" height="14" rx="3" fill="#00B7EB" style="animation-delay:0.6s"/><text class="f" x="54" y="168" font-size="15" fill="#0D0C0A" style="animation-delay:0.6s">TypeScript</text><g class="f" style="animation-delay:0.7s"><rect x="168" y="150" width="78.8" height="26" rx="6" fill="#E6E0CD"/><text x="178" y="168" font-size="14" fill="#0D0C0A">Next.js</text></g><g class="f" style="animation-delay:0.8s"><rect x="254.8" y="150" width="62" height="26" rx="6" fill="#E6E0CD"/><text x="264.8" y="168" font-size="14" fill="#0D0C0A">React</text></g><g class="f" style="animation-delay:0.9s"><rect x="324.8" y="150" width="78.8" height="26" rx="6" fill="#E6E0CD"/><text x="334.8" y="168" font-size="14" fill="#0D0C0A">Node.js</text></g>
+
+</svg>
